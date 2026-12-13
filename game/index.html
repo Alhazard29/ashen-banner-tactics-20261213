@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ashen Banner — turn-based tactics</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="app">
+  <header id="topbar">
+    <div id="brand"><span id="banner-mark"></span><div><h1>ASHEN BANNER</h1><p>turn-based tactics &middot; four battles, one banner</p></div></div>
+    <div id="battle-info">
+      <div id="battle-name">Battle 1 — The Ford</div>
+      <div id="objective">Rout the raiders</div>
+    </div>
+    <div id="top-actions">
+      <button id="btn-help" title="How to play (H)">? How to play</button>
+      <button id="btn-sound" title="Sound on/off">Sound: on</button>
+      <button id="btn-restart" title="Restart campaign">Restart</button>
+    </div>
+  </header>
+  <main id="layout">
+    <section id="board-wrap">
+      <canvas id="board" width="864" height="648"></canvas>
+      <div id="banner-flash" class="hidden"></div>
+      <div id="overlay" class="hidden"></div>
+    </section>
+    <aside id="side">
+      <div id="turn-order-box" class="panel">
+        <h2>Turn order <span id="round-label">Round 1</span></h2>
+        <div id="turn-order"></div>
+      </div>
+      <div id="unit-card" class="panel"></div>
+      <div id="preview-card" class="panel hidden"></div>
+      <div id="actions" class="panel"></div>
+      <button id="btn-end-turn">End turn <span>Space</span></button>
+      <div id="log-box" class="panel">
+        <h2>Battle log</h2>
+        <div id="log"></div>
+      </div>
+    </aside>
+  </main>
+  <footer id="hintbar">Click a blue unit &middot; blue tiles = move &middot; red tiles = attack range &middot; hover an enemy to preview the shot &middot; Tab next unit &middot; arrows + Enter work too</footer>
+</div>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
